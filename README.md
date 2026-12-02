@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://herokuapp.com" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Damasus+Sankuba+Erasong;Full-stack+developer+%26+data+analyst;Building+SaaS+for+Africa" alt="Typing SVG" />
 
   <p>
-    <a href="https://linkedin.com"><img src="https://shields.io" /></a>
-    <a href="mailto:sankdamasus@gmail.com"><img src="https://shields.io" /></a>
-    <a href="https://stardev.io"><img src="https://shields.io" /></a>
+    <a href="https://www.linkedin.com/in/damasuserasong"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:sankdamasus@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://github.com/damasuserasong"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   </p>
 </div>
 
@@ -20,7 +20,7 @@
 
 ### 🛠 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev" />
+  <img alt="Tech stack" src="https://skillicons.dev/icons?i=nextjs,nodejs,ts,js,python,postgres,react,tailwind,git,vercel" />
 </p>
 
 ---
@@ -29,15 +29,15 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[SmartHostelManagementSystem](https://github.com/damasuserasong)** | Automated hostel room allocation, billing, and management platform | `Next.js` `Node.js` `PostgreSQL` |
-| **[OfrendaAi](https://github.com)** | Local-first digital keepsake app turning recorded stories into structured memories | `TypeScript` `Whisper` `Gemma / Ollama` |
-| **[TradeSync](https://github.com)** | Pro trading journal and performance analytics dashboard | `JavaScript` `Analytics` |
-| **[Erasong Portfolio](https://github.com)** | Personal portfolio bridging software engineering, data analytics, and creative design | `Web` `UI/UX` |
+| **[SmartHostelManagementSystem](https://github.com/damasuserasong/SmartHostelManagementSystem)** | Automated hostel room allocation, billing, and management platform | `Next.js` `Node.js` `PostgreSQL` |
+| **[OfrendaAi](https://github.com/damasuserasong/OfrendaAi)** | Local-first digital keepsake app turning recorded stories into structured memories | `TypeScript` `Whisper` `Gemma / Ollama` |
+| **[TradeSync](https://github.com/damasuserasong/TradeSync)** | Pro trading journal and performance analytics dashboard | `JavaScript` `Analytics` |
+| **[Erasong Portfolio](https://github.com/damasuserasong/erasong-portfolio)** | Personal portfolio bridging software engineering, data analytics, and creative design | `Web` `UI/UX` |
 
 ---
 
 ### 📊 GitHub Activity
 <div align="center">
-  <img height="165" src="https://vercel.app" />
-  <img height="165" src="https://vercel.app" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=damasuserasong&show_icons=true&hide_border=true" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damasuserasong&layout=compact&hide_border=true" />
 </div>
