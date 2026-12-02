@@ -25,15 +25,6 @@
 
 ---
 
-### 📌 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[SmartHostelManagementSystem](https://github.com/damasuserasong/SmartHostelManagementSystem)** | Automated hostel room allocation, billing, and management platform | `Next.js` `Node.js` `PostgreSQL` |
-| **[OfrendaAi](https://github.com/damasuserasong/OfrendaAi)** | Local-first digital keepsake app turning recorded stories into structured memories | `TypeScript` `Whisper` `Gemma / Ollama` |
-| **[TradeSync](https://github.com/damasuserasong/TradeSync)** | Pro trading journal and performance analytics dashboard | `JavaScript` `Analytics` |
-| **[Erasong Portfolio](https://github.com/damasuserasong/erasong-portfolio)** | Personal portfolio bridging software engineering, data analytics, and creative design | `Web` `UI/UX` |
-
 ---
 
 ### 📊 GitHub Activity
