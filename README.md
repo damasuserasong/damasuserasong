@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Damasus+Sankuba+Erasong;Full-stack+developer+%26+data+analyst;Building+SaaS+for+Africa" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Sankuba+Damasus+Erasong;Full-stack+developer+%26+data+analyst;Building+Innovative+Systems+for+Africa" alt="Typing SVG" />
 
   <p>
     <a href="https://www.linkedin.com/in/damasuserasong"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
